@@ -1192,9 +1192,9 @@ The AI component can be summarized as:
 
 # 👨‍💻 Author
 
-**Project Type:** 3rd Year Final Semester Project  
+**Project Type:** 3rd Year IBM Project
 **Specialization:** Data Science / IBM-Oriented Specialization  
-**Domain:** Artificial Intelligence + Cybersecurity + Data Science
+**Domain:** Artificial Intelligence + Data Science
 
 **Author:** Palak Pathak
 
